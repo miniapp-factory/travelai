@@ -1,7 +1,6 @@
 "use client";
 
 import { Card, CardHeader, CardTitle, CardDescription } from "@/components/ui/card";
-import { HiddenSpotsProps } from "./hidden-spots";
 
 export interface HiddenSpotsProps {
   city: string;
